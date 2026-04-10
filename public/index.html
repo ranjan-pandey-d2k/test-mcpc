@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LoanFlow – Smart loan management platform. Apply, track and repay loans in minutes." />
+  <title>LoanFlow – Smart Loan Management</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span>Loan<strong>Flow</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#stats">Why us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+        <a href="#apply" class="btn btn-primary">Apply Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">Trusted by 50,000+ borrowers</span>
+        <h1>Smart Loans.<br />Simpler Life.</h1>
+        <p class="hero-sub">
+          LoanFlow gives individuals and businesses instant access to flexible loans
+          with transparent terms, real-time tracking and automated repayments —
+          all from one dashboard.
+        </p>
+        <div class="hero-cta">
+          <a href="#apply" class="btn btn-primary btn-lg">Get Started Free</a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">See how it works</a>
+        </div>
+        <div class="hero-trust">
+          <img src="https://ui-avatars.com/api/?name=A+K&size=36&background=4f46e5&color=fff" alt="user" />
+          <img src="https://ui-avatars.com/api/?name=R+M&size=36&background=06b6d4&color=fff" alt="user" />
+          <img src="https://ui-avatars.com/api/?name=S+P&size=36&background=10b981&color=fff" alt="user" />
+          <span>+49,997 happy customers</span>
+        </div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="hero-card" data-testid="hero-card">
+          <div class="card-head">
+            <span class="card-label">Loan Summary</span>
+            <span class="card-status active">Active</span>
+          </div>
+          <div class="card-amount">₹ 5,00,000</div>
+          <div class="card-meta">Home Improvement Loan</div>
+          <div class="progress-wrap">
+            <div class="progress-bar"><div class="progress-fill" style="width:62%"></div></div>
+            <div class="progress-labels"><span>Paid: ₹3.1L</span><span>Left: ₹1.9L</span></div>
+          </div>
+          <div class="card-stats">
+            <div><span class="stat-label">EMI / Month</span><strong>₹ 8,200</strong></div>
+            <div><span class="stat-label">Rate</span><strong>9.5% p.a.</strong></div>
+            <div><span class="stat-label">Tenure</span><strong>60 mo.</strong></div>
+          </div>
+          <button class="btn btn-primary btn-sm w-full">Make Payment</button>
+        </div>
+        <div class="floating-badge badge-left">
+          <span class="fb-icon">⚡</span>
+          <div><strong>Instant Approval</strong><br /><small>in under 5 mins</small></div>
+        </div>
+        <div class="floating-badge badge-right">
+          <span class="fb-icon">🔒</span>
+          <div><strong>Bank-grade Security</strong><br /><small>256-bit encrypted</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FEATURES ════════════════════════════════ -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">Features</span>
+        <h2>Everything you need to manage loans</h2>
+        <p>One platform for personal loans, business credit, and real-time repayment tracking.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#ede9fe">💸</div>
+          <h3>Instant Disbursement</h3>
+          <p>Funds reach your account within minutes of approval — no waiting, no paperwork queues.</p>
+        </div>
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#d1fae5">📊</div>
+          <h3>Live Dashboard</h3>
+          <p>Track outstanding balance, EMI schedule, and payment history in a single real-time view.</p>
+        </div>
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#dbeafe">🤖</div>
+          <h3>Auto-repayment</h3>
+          <p>Set up auto-debit and never miss an EMI. Get reminders 3 days before each due date.</p>
+        </div>
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#fef3c7">📄</div>
+          <h3>Digital Documents</h3>
+          <p>Upload KYC, income proof and sign agreements digitally — 100% paperless process.</p>
+        </div>
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#fee2e2">🏦</div>
+          <h3>Multiple Loan Types</h3>
+          <p>Personal, home, business, education, vehicle — choose what fits your goal.</p>
+        </div>
+        <div class="feature-card" data-testid="feature-card">
+          <div class="feature-icon" style="background:#f3e8ff">📞</div>
+          <h3>24/7 Support</h3>
+          <p>Dedicated relationship managers available round the clock via chat, call or email.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ HOW IT WORKS ════════════════════════════ -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">Process</span>
+        <h2>Get your loan in 4 simple steps</h2>
+        <p>From application to disbursement — the entire journey takes under 10 minutes.</p>
+      </div>
+      <div class="steps-wrap">
+        <div class="step" data-testid="step-card">
+          <div class="step-number">01</div>
+          <div class="step-body">
+            <h3>Create Account</h3>
+            <p>Sign up with your mobile number and complete basic KYC in 2 minutes.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" data-testid="step-card">
+          <div class="step-number">02</div>
+          <div class="step-body">
+            <h3>Choose Loan</h3>
+            <p>Pick loan type, enter amount and tenure. Our AI shows your best rate instantly.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" data-testid="step-card">
+          <div class="step-number">03</div>
+          <div class="step-body">
+            <h3>Get Approved</h3>
+            <p>Our algorithm reviews your profile and gives an instant approval decision.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" data-testid="step-card">
+          <div class="step-number">04</div>
+          <div class="step-body">
+            <h3>Receive Funds</h3>
+            <p>Money is transferred directly to your bank account — same day, guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ STATS ═══════════════════════════════════ -->
+  <section class="section stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-testid="stat-card">
+          <div class="stat-num" data-target="50000">0</div>
+          <div class="stat-desc">Active Borrowers</div>
+        </div>
+        <div class="stat-card" data-testid="stat-card">
+          <div class="stat-num" data-target="2500" data-prefix="₹" data-suffix="Cr+">0</div>
+          <div class="stat-desc">Total Disbursed</div>
+        </div>
+        <div class="stat-card" data-testid="stat-card">
+          <div class="stat-num" data-target="98" data-suffix="%">0</div>
+          <div class="stat-desc">Approval Rate</div>
+        </div>
+        <div class="stat-card" data-testid="stat-card">
+          <div class="stat-num" data-target="4" data-suffix=" min">0</div>
+          <div class="stat-desc">Avg. Approval Time</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═════════════════════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">Reviews</span>
+        <h2>What our customers say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-testid="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Got my business loan of ₹10L approved in literally 7 minutes. The dashboard is incredibly clean and the auto-EMI feature saved me multiple times."</p>
+          <div class="reviewer">
+            <img src="https://ui-avatars.com/api/?name=Arun+Kumar&size=44&background=4f46e5&color=fff" alt="Arun Kumar" />
+            <div><strong>Arun Kumar</strong><small>Small Business Owner, Pune</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-testid="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Compared 5 apps before LoanFlow. The interest rate was lowest and the entire process was paperless. My home loan got disbursed the same evening."</p>
+          <div class="reviewer">
+            <img src="https://ui-avatars.com/api/?name=Riya+Mehta&size=44&background=06b6d4&color=fff" alt="Riya Mehta" />
+            <div><strong>Riya Mehta</strong><small>Software Engineer, Bengaluru</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-testid="testimonial-card">
+          <div class="stars">★★★★☆</div>
+          <p>"The EMI calculator and repayment tracker are super useful. I can see exactly how much principal vs interest I'm paying each month. Very transparent."</p>
+          <div class="reviewer">
+            <img src="https://ui-avatars.com/api/?name=Sameer+Patil&size=44&background=10b981&color=fff" alt="Sameer Patil" />
+            <div><strong>Sameer Patil</strong><small>Freelance Designer, Mumbai</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ LOAN CALCULATOR ══════════════════════════ -->
+  <section class="section section-alt" id="calculator">
+    <div class="container">
+      <div class="calc-wrap">
+        <div class="calc-info">
+          <span class="badge">EMI Calculator</span>
+          <h2>Know your EMI before you apply</h2>
+          <p>Adjust the sliders to see your estimated monthly instalment instantly. No impact on your credit score.</p>
+          <a href="#apply" class="btn btn-primary btn-lg">Apply at this rate</a>
+        </div>
+        <div class="calc-card" data-testid="calculator-card">
+          <div class="calc-field">
+            <label>Loan Amount <span id="amtDisplay">₹5,00,000</span></label>
+            <input type="range" id="loanAmt" min="50000" max="5000000" step="50000" value="500000" />
+            <div class="range-labels"><span>₹50K</span><span>₹50L</span></div>
+          </div>
+          <div class="calc-field">
+            <label>Interest Rate <span id="rateDisplay">9.5%</span></label>
+            <input type="range" id="loanRate" min="7" max="24" step="0.5" value="9.5" />
+            <div class="range-labels"><span>7%</span><span>24%</span></div>
+          </div>
+          <div class="calc-field">
+            <label>Tenure <span id="tenureDisplay">36 months</span></label>
+            <input type="range" id="loanTenure" min="6" max="84" step="6" value="36" />
+            <div class="range-labels"><span>6 mo</span><span>84 mo</span></div>
+          </div>
+          <div class="calc-result">
+            <div class="result-item">
+              <span>Monthly EMI</span>
+              <strong id="emiResult">₹15,899</strong>
+            </div>
+            <div class="result-item">
+              <span>Total Interest</span>
+              <strong id="interestResult">₹72,364</strong>
+            </div>
+            <div class="result-item">
+              <span>Total Payment</span>
+              <strong id="totalResult">₹5,72,364</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ APPLY / CTA ══════════════════════════════ -->
+  <section class="section cta-section" id="apply">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-text">
+          <h2>Ready to take control of your finances?</h2>
+          <p>Join 50,000+ borrowers who trust LoanFlow for fast, fair and fully digital loans.</p>
+        </div>
+        <form class="cta-form" id="applyForm" novalidate data-testid="apply-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Arun Kumar" required />
+              <span class="field-error" id="nameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              <span class="field-error" id="phoneErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="field-error" id="emailErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="loanType">Loan Type</label>
+              <select id="loanType" name="loanType" required>
+                <option value="">Select type</option>
+                <option>Personal Loan</option>
+                <option>Home Loan</option>
+                <option>Business Loan</option>
+                <option>Education Loan</option>
+                <option>Vehicle Loan</option>
+              </select>
+              <span class="field-error" id="loanTypeErr"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg w-full">Submit Application →</button>
+          <p class="form-note">By submitting, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+          <div class="form-success" id="formSuccess">
+            ✅ Application submitted! Our team will contact you within 30 minutes.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ══════════════════════════════════ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <span class="badge">Contact Us</span>
+          <h2>We're here to help</h2>
+          <p>Reach us anytime — our support team is available 24/7.</p>
+        </div>
+        <div class="contact-cards">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div><strong>Email</strong><br /><a href="mailto:support@loanflow.in">support@loanflow.in</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div><strong>Phone</strong><br /><a href="tel:+918001234567">1800-123-4567 (Toll Free)</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💬</span>
+            <div><strong>Live Chat</strong><br /><span>Available on the dashboard</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" data-testid="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">⬡</span>
+          <span>Loan<strong>Flow</strong></span>
+        </a>
+        <p>Making loans simple, fast and fair for every Indian.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">📸</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#calculator">EMI Calculator</a>
+          <a href="#apply">Apply Now</a>
+        </div>
+        <div>
+          <h4>Loans</h4>
+          <a href="#">Personal Loan</a>
+          <a href="#">Home Loan</a>
+          <a href="#">Business Loan</a>
+          <a href="#">Education Loan</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">RBI Guidelines</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 LoanFlow Financial Services Pvt. Ltd. | RBI Registered NBFC | CIN: U65910MH2020PTC123456</p>
+        <p>Loans are subject to credit approval. Interest rates may vary. Please read all terms carefully.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
