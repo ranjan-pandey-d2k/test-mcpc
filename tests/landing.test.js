@@ -114,6 +114,33 @@ describe('Landing Page – HTML structure', () => {
   });
 });
 
+describe('Loan Products section', () => {
+  let html;
+
+  beforeAll(() => {
+    const htmlPath = require('path').join(__dirname, '..', 'public', 'index.html');
+    html = require('fs').readFileSync(htmlPath, 'utf8');
+  });
+
+  it('has loan-products section', () => {
+    expect(html).toContain('id="loan-products"');
+  });
+
+  it('has 6 loan product cards', () => {
+    const matches = html.match(/data-testid="loan-product-card"/g) || [];
+    expect(matches.length).toBe(6);
+  });
+
+  it('has all 6 loan types', () => {
+    expect(html).toContain('Personal Loan');
+    expect(html).toContain('Home Loan');
+    expect(html).toContain('Business Loan');
+    expect(html).toContain('Education Loan');
+    expect(html).toContain('Vehicle Loan');
+    expect(html).toContain('Gold Loan');
+  });
+});
+
 describe('EMI Calculator – logic', () => {
   // Pure function extracted for unit testing
   function calcEMI(principal, annualRate, months) {

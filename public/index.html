@@ -20,6 +20,7 @@
       </a>
       <nav class="nav-links" id="navLinks">
         <a href="#features">Features</a>
+        <a href="#loan-products">Loans</a>
         <a href="#how-it-works">How it works</a>
         <a href="#stats">Why us</a>
         <a href="#testimonials">Reviews</a>
@@ -37,6 +38,7 @@
     <div class="hero-bg">
       <div class="blob blob-1"></div>
       <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
     </div>
     <div class="container hero-inner">
       <div class="hero-text">
@@ -67,7 +69,7 @@
           <div class="card-amount">₹ 5,00,000</div>
           <div class="card-meta">Home Improvement Loan</div>
           <div class="progress-wrap">
-            <div class="progress-bar"><div class="progress-fill" style="width:62%"></div></div>
+            <div class="progress-bar"><div class="progress-fill hero-progress" style="width:0%"></div></div>
             <div class="progress-labels"><span>Paid: ₹3.1L</span><span>Left: ₹1.9L</span></div>
           </div>
           <div class="card-stats">
@@ -85,9 +87,28 @@
           <span class="fb-icon">🔒</span>
           <div><strong>Bank-grade Security</strong><br /><small>256-bit encrypted</small></div>
         </div>
+        <div class="floating-badge badge-bottom">
+          <span class="fb-icon">💰</span>
+          <div><strong>₹12,300 saved</strong><br /><small>vs last year</small></div>
+        </div>
       </div>
     </div>
   </section>
+
+  <!-- ═══════════════════════════ TRUST BAR ═══════════════════════════════ -->
+  <div class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item"><span class="trust-icon">🏦</span><span>RBI Registered NBFC</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">🔐</span><span>ISO 27001 Certified</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">⭐</span><span>4.8/5 on App Store</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">🏆</span><span>Best Fintech 2025</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">📱</span><span>2M+ App Downloads</span></div>
+    </div>
+  </div>
 
   <!-- ═══════════════════════════ FEATURES ════════════════════════════════ -->
   <section class="section" id="features">
@@ -132,8 +153,100 @@
     </div>
   </section>
 
+  <!-- ═══════════════════════════ LOAN PRODUCTS ════════════════════════════ -->
+  <section class="section section-alt" id="loan-products">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">Loan Products</span>
+        <h2>Find the right loan for you</h2>
+        <p>Flexible options designed for every need — from home dreams to business goals.</p>
+      </div>
+      <div class="loan-products-grid">
+
+        <div class="loan-product-card lp-personal" data-testid="loan-product-card">
+          <div class="lp-icon">👤</div>
+          <div class="lp-type">Personal Loan</div>
+          <div class="lp-rate">10.5% – 18% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to ₹25 Lakhs</li>
+            <li>Tenure: 12 – 60 months</li>
+            <li>No collateral needed</li>
+            <li>Disbursal in 4 hours</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+        <div class="loan-product-card lp-home" data-testid="loan-product-card">
+          <div class="lp-icon">🏠</div>
+          <div class="lp-type">Home Loan</div>
+          <div class="lp-rate">8.5% – 10% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to ₹5 Crores</li>
+            <li>Tenure: up to 30 years</li>
+            <li>Tax benefits under 80C</li>
+            <li>Balance transfer available</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+        <div class="loan-product-card lp-business" data-testid="loan-product-card">
+          <div class="lp-icon">💼</div>
+          <div class="lp-type">Business Loan</div>
+          <div class="lp-rate">12% – 20% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to ₹50 Lakhs</li>
+            <li>Tenure: 12 – 48 months</li>
+            <li>Minimal documentation</li>
+            <li>Overdraft facility</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+        <div class="loan-product-card lp-education" data-testid="loan-product-card">
+          <div class="lp-icon">🎓</div>
+          <div class="lp-type">Education Loan</div>
+          <div class="lp-rate">9% – 13% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to ₹75 Lakhs</li>
+            <li>Moratorium period</li>
+            <li>Covers tuition + living</li>
+            <li>Tax benefit under 80E</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+        <div class="loan-product-card lp-vehicle" data-testid="loan-product-card">
+          <div class="lp-icon">🚗</div>
+          <div class="lp-type">Vehicle Loan</div>
+          <div class="lp-rate">7.5% – 11% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to 100% on-road price</li>
+            <li>Tenure: 12 – 84 months</li>
+            <li>New &amp; used vehicles</li>
+            <li>Same-day approval</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+        <div class="loan-product-card lp-gold" data-testid="loan-product-card">
+          <div class="lp-icon">🥇</div>
+          <div class="lp-type">Gold Loan</div>
+          <div class="lp-rate">7% – 9% p.a.</div>
+          <ul class="lp-features">
+            <li>Up to 75% of gold value</li>
+            <li>Tenure: 3 – 24 months</li>
+            <li>Instant disbursal</li>
+            <li>Secure vault storage</li>
+          </ul>
+          <a href="#apply" class="btn btn-outline lp-btn">Apply Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ═══════════════════════════ HOW IT WORKS ════════════════════════════ -->
-  <section class="section section-alt" id="how-it-works">
+  <section class="section" id="how-it-works">
     <div class="container">
       <div class="section-head">
         <span class="badge">Process</span>
@@ -181,18 +294,22 @@
     <div class="container">
       <div class="stats-grid">
         <div class="stat-card" data-testid="stat-card">
+          <div class="stat-icon-wrap">👥</div>
           <div class="stat-num" data-target="50000">0</div>
           <div class="stat-desc">Active Borrowers</div>
         </div>
         <div class="stat-card" data-testid="stat-card">
+          <div class="stat-icon-wrap">💰</div>
           <div class="stat-num" data-target="2500" data-prefix="₹" data-suffix="Cr+">0</div>
           <div class="stat-desc">Total Disbursed</div>
         </div>
         <div class="stat-card" data-testid="stat-card">
+          <div class="stat-icon-wrap">✅</div>
           <div class="stat-num" data-target="98" data-suffix="%">0</div>
           <div class="stat-desc">Approval Rate</div>
         </div>
         <div class="stat-card" data-testid="stat-card">
+          <div class="stat-icon-wrap">⚡</div>
           <div class="stat-num" data-target="4" data-suffix=" min">0</div>
           <div class="stat-desc">Avg. Approval Time</div>
         </div>
@@ -263,17 +380,26 @@
             <div class="range-labels"><span>6 mo</span><span>84 mo</span></div>
           </div>
           <div class="calc-result">
-            <div class="result-item">
-              <span>Monthly EMI</span>
-              <strong id="emiResult">₹15,899</strong>
+            <div class="calc-donut-wrap">
+              <div class="calc-donut" id="calcDonut"></div>
+              <div class="calc-donut-legend">
+                <span class="legend-principal">Principal</span>
+                <span class="legend-interest">Interest</span>
+              </div>
             </div>
-            <div class="result-item">
-              <span>Total Interest</span>
-              <strong id="interestResult">₹72,364</strong>
-            </div>
-            <div class="result-item">
-              <span>Total Payment</span>
-              <strong id="totalResult">₹5,72,364</strong>
+            <div class="result-items">
+              <div class="result-item">
+                <span>Monthly EMI</span>
+                <strong id="emiResult">₹15,899</strong>
+              </div>
+              <div class="result-item">
+                <span>Total Interest</span>
+                <strong id="interestResult">₹72,364</strong>
+              </div>
+              <div class="result-item">
+                <span>Total Payment</span>
+                <strong id="totalResult">₹5,72,364</strong>
+              </div>
             </div>
           </div>
         </div>
@@ -288,6 +414,11 @@
         <div class="cta-text">
           <h2>Ready to take control of your finances?</h2>
           <p>Join 50,000+ borrowers who trust LoanFlow for fast, fair and fully digital loans.</p>
+          <div class="cta-trust">
+            <span>🔒 Secure &amp; Encrypted</span>
+            <span>⚡ Instant Decision</span>
+            <span>📄 100% Paperless</span>
+          </div>
         </div>
         <form class="cta-form" id="applyForm" novalidate data-testid="apply-form">
           <div class="form-row">
@@ -317,6 +448,7 @@
                 <option>Business Loan</option>
                 <option>Education Loan</option>
                 <option>Vehicle Loan</option>
+                <option>Gold Loan</option>
               </select>
               <span class="field-error" id="loanTypeErr"></span>
             </div>
@@ -382,10 +514,10 @@
         </div>
         <div>
           <h4>Loans</h4>
-          <a href="#">Personal Loan</a>
-          <a href="#">Home Loan</a>
-          <a href="#">Business Loan</a>
-          <a href="#">Education Loan</a>
+          <a href="#loan-products">Personal Loan</a>
+          <a href="#loan-products">Home Loan</a>
+          <a href="#loan-products">Business Loan</a>
+          <a href="#loan-products">Education Loan</a>
         </div>
         <div>
           <h4>Company</h4>

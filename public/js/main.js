@@ -19,6 +19,16 @@ navLinks.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => navLinks.classList.remove('open'));
 });
 
+// ── Hero progress bar animation on load ─────────────────────────────────
+window.addEventListener('load', () => {
+  const heroProgress = document.querySelector('.hero-progress');
+  if (heroProgress) {
+    setTimeout(() => {
+      heroProgress.style.width = '62%';
+    }, 600);
+  }
+});
+
 // ── Counter animation ────────────────────────────────────────────────────
 function animateCount(el) {
   const target   = parseInt(el.dataset.target, 10);
@@ -63,6 +73,24 @@ function formatINR(n) {
   return '₹' + Math.round(n).toLocaleString('en-IN');
 }
 
+function updateCalcDonut(principal, interest) {
+  const donut = document.getElementById('calcDonut');
+  if (!donut) return;
+  const total = principal + interest;
+  if (total <= 0) return;
+  const principalPct = Math.round((principal / total) * 100);
+  const interestPct  = 100 - principalPct;
+  donut.style.background =
+    `conic-gradient(var(--primary) 0% ${principalPct}%, var(--accent) ${principalPct}% 100%)`;
+  // Update legend labels with percentages
+  const legP = donut.closest('.calc-donut-wrap') &&
+               donut.closest('.calc-donut-wrap').querySelector('.legend-principal');
+  const legI = donut.closest('.calc-donut-wrap') &&
+               donut.closest('.calc-donut-wrap').querySelector('.legend-interest');
+  if (legP) legP.textContent = `Principal ${principalPct}%`;
+  if (legI) legI.textContent = `Interest ${interestPct}%`;
+}
+
 function updateCalc() {
   const amt    = parseInt(document.getElementById('loanAmt').value, 10);
   const rate   = parseFloat(document.getElementById('loanRate').value);
@@ -79,6 +107,8 @@ function updateCalc() {
   document.getElementById('emiResult').textContent      = formatINR(emi);
   document.getElementById('interestResult').textContent = formatINR(interest);
   document.getElementById('totalResult').textContent    = formatINR(total);
+
+  updateCalcDonut(amt, interest);
 }
 
 ['loanAmt', 'loanRate', 'loanTenure'].forEach((id) => {
@@ -131,7 +161,7 @@ if (applyForm) {
 }
 
 // ── Smooth active-nav highlight on scroll ────────────────────────────────
-const sections = document.querySelectorAll('section[id]');
+const sections   = document.querySelectorAll('section[id]');
 const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
 
 const navObserver = new IntersectionObserver((entries) => {
